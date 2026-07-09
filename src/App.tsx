@@ -1,7 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:4000/todos";
+const API_URL = "/todos";
 
 type Todo = {
   id: number;
